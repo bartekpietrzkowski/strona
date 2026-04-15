@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Planner – Bartek Pietrzkowski</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav id="navbar">
+    <a href="#home" class="nav-btn shape-left" data-target="home"><span>Strona główna</span></a>
+    <div class="nav-btn shape-center"><span>Bartek Pietrzkowski · 4TI2</span></div>
+    <a href="#planner" class="nav-btn shape-right" data-target="planner"><span>Planner</span></a>
+</nav>
+
+<section id="home">
+    <h1>Planuj <span class="accent">Zadania</span></h1>
+    <p class="sub">Narzędzie do ogarnięcia i pilnowania zadań</p>
+    <div class="home-stats">
+        <div class="home-stat"><span class="stat-num" id="heroAll">0</span> zadań</div>
+        <div class="home-stat"><span class="stat-num" id="heroDone">0</span> zrobionych</div>
+        <div class="home-stat"><span class="stat-num" id="heroLeft">0</span> zostało</div>
+    </div>
+    <a href="#planner" class="go-btn" id="goBtn">&#8595; Przejdź do plannera</a>
+</section>
+
+<section id="planner">
+
+    <div class="add-box">
+        <h2>Dodaj zadanie</h2>
+        <form id="taskForm">
+            <input type="text" id="inputTask" placeholder="Wpisz co masz do zrobienia..." required>
+            <div class="form-bottom">
+                <select id="inputCategory">
+                    <option value="ogólne">Ogólne</option>
+                    <option value="szkoła">Szkoła</option>
+                    <option value="praca">Praca</option>
+                    <option value="dom">Dom</option>
+                </select>
+                <button type="submit" class="btn-add">Dodaj</button>
+            </div>
+        </form>
+    </div>
+
+    <div class="filter-row">
+        <span class="filter-label">Pokaż:</span>
+        <button class="filter-btn active" data-filter="wszystkie">Wszystkie</button>
+        <button class="filter-btn" data-filter="do zrobienia">Do zrobienia</button>
+        <button class="filter-btn" data-filter="wykonane">Zrobione</button>
+    </div>
+
+    <div id="taskList" class="task-list"></div>
+
+</section>
+
+<footer>Zrobił Bartek Pietrzkowski · 4TI2</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

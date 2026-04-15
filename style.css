@@ -1,0 +1,103 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+#navbar {
+    text-align: center;
+    padding: 10px;
+}
+
+.nav-btn {
+    display: inline-block;
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid black;
+    text-decoration: none;
+    color: black;
+}
+
+#home {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#home h1 {
+    font-size: 30px;
+}
+
+.sub {
+    margin-bottom: 20px;
+}
+
+.home-stats {
+    margin-bottom: 20px;
+}
+
+.home-stat {
+    margin: 10px 0;
+}
+
+.go-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 1px solid black;
+    text-decoration: none;
+    color: black;
+}
+
+#planner {
+    width: 80%;
+    margin: auto;
+}
+
+.add-box,
+.task-item {
+    border: 1px solid black;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+#taskForm input,
+#taskForm select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid black;
+}
+
+.form-bottom {
+    margin-top: 10px;
+}
+
+.btn-add,
+.filter-btn,
+.task-delete,
+.task-check {
+    padding: 10px;
+    border: 1px solid black;
+    background: white;
+    cursor: pointer;
+}
+
+.filter-row {
+    margin-bottom: 20px;
+}
+
+.task-name {
+    font-size: 18px;
+}
+
+.task-meta {
+    font-size: 12px;
+}
+
+.empty-msg {
+    text-align: center;
+    padding: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+}
